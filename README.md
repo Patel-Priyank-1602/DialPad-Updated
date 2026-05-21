@@ -1,6 +1,6 @@
 # 📞 Java Swing Dial Pad
 
-A simple Java-based Dial Pad GUI application using **Swing**, which simulates a phone dialer interface and plays a ringtone when a valid 10-digit number is entered.
+A simple Java-based Dial Pad GUI application using **Swing**, which simulates a phone dialer interface and plays a ringtone when a valid 10-digit number is entered
 
 ## 💡 Features
 
